@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import HUD from './HUD.jsx';
-import Heart from './Heart.jsx';
+import Heart from './Heart';
 
 const GameScreen = ({ onEnd }) => {
   const [score, setScore] = useState(0);

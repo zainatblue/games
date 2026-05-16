@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import StartScreen from "./components/StartScreen";
-import GameScreen from "./components/GameScreen";
-import EndScreen from "./components/EndScreen";
+import StartScreen from "./StartScreen";
+import GameScreen from "./GameScreen";
+import EndScreen from "./EndScreen";
 import './index.css';
 
 function App() {

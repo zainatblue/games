@@ -5,6 +5,7 @@ const Heart = ({ type, x, duration, onTap, onMiss }) => (
     className="heart-obj"
     style={{ left: `${x}vw`, animationDuration: `${duration}s` }}
     onTouchStart={onTap}
+    onClick={onTap}
     onAnimationEnd={onMiss}
   >
     {type === 'CROWN' ? '👑' : '💙'}

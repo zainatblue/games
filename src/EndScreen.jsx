@@ -22,7 +22,11 @@ const EndScreen = ({ score, onRestart }) => {
       </p>
       <p style={{ fontSize: '0.8rem', opacity: 0.7 }}>Udah mandi belum hari ini? 🚿</p>
       
-      <button className="btn-main" onTouchStart={onRestart} onClick={onRestart}>
+      <button 
+        className="btn-main" 
+        onTouchStart={(e) => { e.preventDefault(); onRestart(); }} 
+        onClick={onRestart}
+      >
         Main Lagi
       </button>
     </div>
